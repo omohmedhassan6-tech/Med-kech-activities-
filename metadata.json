@@ -1,0 +1,6 @@
+{
+  "name": "Med kech activités",
+  "description": "Marrakech desert tours and outdoor excursions: Quad simple, Quad double, Dromadaire, Buggy 550cc, and Buggy 1000cc with multilingual support and booking via WhatsApp, Facebook, and Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
