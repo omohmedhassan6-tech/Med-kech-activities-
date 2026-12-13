@@ -18,7 +18,7 @@ export const HERO_IMAGE = '/src/assets/images/hero_desert_expedition_17963164466
 
 export const AGENCY_CONTACT = {
   whatsappNumber: '212764465459',
-  facebookUrl: 'https://www.facebook.com/profile.php?id=61596848266136,
+  facebookUrl: 'https://www.facebook.com/profile.php?id=61596848266136',
   instagramUrl: 'https://www.instagram.com/med_kech_activites?knvt=MWJ6OW1oZzV1cW5h',
 };
 
