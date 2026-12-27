@@ -17,6 +17,7 @@ export interface ActivityItem {
 export const HERO_IMAGE = '/src/assets/images/hero_desert_expedition_1796316446684.jpg';
 
 export const AGENCY_CONTACT = {
+  heroUrl: HERO_IMAGE,
   whatsappNumber: '212764465459',
   facebookUrl: 'https://www.facebook.com/profile.php?id=61596848266136',
   instagramUrl: 'https://www.instagram.com/med_kech_activites?knvt=MWJ6OW1oZzV1cW5h',

@@ -5,8 +5,8 @@ import ActivityCard from './components/ActivityCard';
 import BookingSection from './components/BookingSection';
 import {
   ACTIVITIES,
+  AGENCY_CONTACT,
   ActivityCategory,
-  HERO_IMAGE,
   LanguageCode,
   TRANSLATIONS,
 } from './data/tours';
@@ -79,7 +79,7 @@ export default function App() {
             {/* Background Hero Photography with Measured Scrim */}
             {!heroImgError ? (
               <img
-                src={HERO_IMAGE}
+                src={AGENCY_CONTACT.heroUrl}
                 alt={t.heroTitle}
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgError(true)}
